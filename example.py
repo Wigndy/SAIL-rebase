@@ -19,6 +19,8 @@ from modeling_sail import get_transformer_and_tokenizer
 from transformers import DynamicCache, GenerationConfig
 
 
+Brother hood
+
 NON_VISION_TOKEN_ID = -1
 
 
